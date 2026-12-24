@@ -1,40 +1,59 @@
-# Hi, I'm Youssef
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" alt="Youssef Abdelhafeaz, AI and Software Engineer" width="100%">
+</picture>
 
-AI & Software Engineering graduate (Arab Open University, 2026) based in Cairo, Egypt. I build applied projects in computer vision, machine learning, LLMs and mobile apps, and I use AI coding assistants in my workflow.
+AI and Software Engineering graduate (Arab Open University, 2026) based in Cairo, Egypt. I build applied AI projects, from computer vision on the desktop to LLM features in mobile apps, and I use AI coding assistants in my workflow.
 
-**Open to internships and junior AI / software engineering roles.**
+**Open to internships and junior AI / software engineering roles.** Reach me on [LinkedIn](https://www.linkedin.com/in/youssef-abd-alhafeaz-02b72122a).
 
-## Projects
+## Featured projects
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [**PreVita**](https://github.com/youssefabdalhafaez/previta) | Offline-first nutrition tracking app. Graduation project (grade A), shown at the AOU Graduation Projects Expo 2026. | TypeScript, React Native, Supabase, Gemini API |
-| [**GazeAssist**](https://github.com/youssefabdalhafaez/gazeassist) | Research prototype that estimates which object you are looking at from one webcam and says its name. | Python, ONNX Runtime, OpenCV, MediaPipe, YOLO-World, CLIP |
-| **Phage-host prediction** | Machine learning research on predicting which bacteriophages infect which bacteria. Paper in progress. | Python, matrix completion |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-The PreVita and GazeAssist repositories are showcases with architecture, results and code samples. The full source is private.
+### [PreVita](https://github.com/youssefabdalhafaez/previta)
 
-## Skills
+Offline-first nutrition tracking app. Graduation project, grade A, shown at the AOU Graduation Projects Expo 2026.
 
-**Languages**
+- 2,000+ automated tests
+- AI calls go through authenticated, rate-limited server functions
+- Search in Arabic and English
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4B5563?style=flat-square)
+`TypeScript` `React Native` `Supabase` `Gemini`
 
-**AI and computer vision**
+</td>
+<td width="50%" valign="top">
 
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=mediapipe&logoColor=white) ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini_API-1A73E8?style=flat-square&logo=googlegemini&logoColor=white)
+### [GazeAssist](https://github.com/youssefabdalhafaez/gazeassist)
 
-**Apps, data and testing**
+Research prototype that estimates which object you are looking at from one webcam and says its name.
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Supabase](https://img.shields.io/badge/Supabase-1F7A54?style=flat-square&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A7BBB?style=flat-square&logo=pytest&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-99424F?style=flat-square&logo=jest&logoColor=white) ![Git](https://img.shields.io/badge/Git-C5402B?style=flat-square&logo=git&logoColor=white)
+- Five pretrained models in one pipeline
+- 94% precision when it answers (102 photos, offline test)
+- 135 automated tests
+
+`Python` `ONNX Runtime` `OpenCV` `CLIP`
+
+</td>
+</tr>
+</table>
+
+**Phage-host prediction** (research, paper in progress): a matrix-completion model that predicts which bacteriophages infect which bacteria.
+
+<sub>The PreVita and GazeAssist repositories are showcases with architecture, results and code samples. The full source is private.</sub>
+
+## Languages and tools
+
+| | |
+| :-- | :-- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-21262d?style=for-the-badge&logo=python&logoColor=FFD43B) ![TypeScript](https://img.shields.io/badge/TypeScript-21262d?style=for-the-badge&logo=typescript&logoColor=4C9AE8) ![SQL](https://img.shields.io/badge/SQL-21262d?style=for-the-badge) |
+| **AI and vision** | ![OpenCV](https://img.shields.io/badge/OpenCV-21262d?style=for-the-badge&logo=opencv&logoColor=9B8AFB) ![MediaPipe](https://img.shields.io/badge/MediaPipe-21262d?style=for-the-badge&logo=mediapipe&logoColor=22B8CF) ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-21262d?style=for-the-badge&logo=onnx&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini_API-21262d?style=for-the-badge&logo=googlegemini&logoColor=8AB4F8) |
+| **Apps** | ![React Native](https://img.shields.io/badge/React_Native-21262d?style=for-the-badge&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-21262d?style=for-the-badge&logo=expo&logoColor=white) ![PySide6](https://img.shields.io/badge/PySide6-21262d?style=for-the-badge&logo=qt&logoColor=41CD52) |
+| **Data and backend** | ![Supabase](https://img.shields.io/badge/Supabase-21262d?style=for-the-badge&logo=supabase&logoColor=3FCF8E) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-21262d?style=for-the-badge&logo=postgresql&logoColor=7FA6F8) ![SQLite](https://img.shields.io/badge/SQLite-21262d?style=for-the-badge&logo=sqlite&logoColor=6CB6E8) |
+| **Testing and tools** | ![pytest](https://img.shields.io/badge/pytest-21262d?style=for-the-badge&logo=pytest&logoColor=4FB3E8) ![Jest](https://img.shields.io/badge/Jest-21262d?style=for-the-badge&logo=jest&logoColor=F0737D) ![Git](https://img.shields.io/badge/Git-21262d?style=for-the-badge&logo=git&logoColor=F47C5C) |
 
 ## Courses
 
-- Artificial Intelligence (IBM)
-- Intro to Machine Learning (Kaggle)
-- LLM Course (Hugging Face)
-- Generative AI (DeepLearning.AI)
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/youssef-abd-alhafeaz-02b72122a)
+Artificial Intelligence (IBM) · Intro to Machine Learning (Kaggle) · LLM Course (Hugging Face) · Generative AI (DeepLearning.AI)
