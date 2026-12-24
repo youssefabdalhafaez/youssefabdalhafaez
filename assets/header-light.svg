@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Youssef Abdelhafeaz, AI and Software Engineer">
+<rect width="1200" height="300" rx="16" fill="#eef3f4"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<text x="64" y="126" font-size="56" font-weight="700" fill="#17212b">Youssef Abdelhafeaz</text>
+<text x="64" y="176" font-size="30" fill="#0b7568">AI and Software Engineer</text>
+<text x="64" y="224" font-size="24" fill="#4a5663">Computer vision, LLM apps and mobile</text>
+</g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M768 150Q824 98 880 150Q824 202 768 150Z" stroke="#17212b" stroke-width="4"/>
+<circle cx="824" cy="150" r="20" stroke="#0b7568" stroke-width="4"/>
+<path d="M898 146L1000 118M898 154L1000 190" stroke="#0b7568" stroke-width="3" stroke-dasharray="2 11"/>
+<path d="M1016 106V84H1038M1114 84H1136V106M1136 194V216H1114M1038 216H1016V194" stroke="#0b7568" stroke-width="4"/>
+<path d="M1044 124H1092V170Q1092 184 1078 184H1058Q1044 184 1044 170ZM1092 136H1100Q1112 136 1112 149T1100 162H1092" stroke="#17212b" stroke-width="4"/>
+</g>
+<circle cx="824" cy="150" r="7" fill="#0b7568"/>
+</svg>
