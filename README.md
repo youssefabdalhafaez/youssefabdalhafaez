@@ -3,6 +3,8 @@
   <img src="./assets/header-light.svg" alt="Youssef Abdelhafeaz, AI and Software Engineer" width="100%">
 </picture>
 
+<br>
+
 AI and Software Engineering graduate (Arab Open University, 2026) based in Cairo, Egypt. I build applied AI projects, from computer vision on the desktop to LLM features in mobile apps, and I use AI coding assistants in my workflow.
 
 **Open to internships and junior AI / software engineering roles.** Reach me on [LinkedIn](https://www.linkedin.com/in/youssef-abd-alhafeaz-02b72122a).
@@ -46,7 +48,7 @@ Research prototype that estimates which object you are looking at from one webca
 
 ## Languages and tools
 
-| | |
+| Area | Tools |
 | :-- | :-- |
 | **Languages** | ![Python](https://img.shields.io/badge/Python-21262d?style=for-the-badge&logo=python&logoColor=FFD43B) ![TypeScript](https://img.shields.io/badge/TypeScript-21262d?style=for-the-badge&logo=typescript&logoColor=4C9AE8) ![SQL](https://img.shields.io/badge/SQL-21262d?style=for-the-badge) |
 | **AI and vision** | ![OpenCV](https://img.shields.io/badge/OpenCV-21262d?style=for-the-badge&logo=opencv&logoColor=9B8AFB) ![MediaPipe](https://img.shields.io/badge/MediaPipe-21262d?style=for-the-badge&logo=mediapipe&logoColor=22B8CF) ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-21262d?style=for-the-badge&logo=onnx&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini_API-21262d?style=for-the-badge&logo=googlegemini&logoColor=8AB4F8) |
